@@ -59,11 +59,6 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 
 - Add `flatten_tool` configuration option.
 
-### Fixed
-
-- Don't error if the project's `id` is not a string, in the organization reference additional check.
-- Change the `root_id` configuration option from `"main"` to `"id"`.
-
 ### Removed
 
 - `--compact` and `--output` CLI options
@@ -71,6 +66,11 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 - `cache` argument from `oc4ids_json_output()` in `libcoveoc4ids.api`
 - `root_is_list` configuration option
 - `APIException` class in `libcoveoc4ids.api`
+
+### Fixed
+
+- Don't error if the project's `id` is not a string, in the organization reference additional check.
+- Change the `root_id` configuration option from `"main"` to `"id"`.
 
 ## 0.5.0 (2023-12-19)
 
